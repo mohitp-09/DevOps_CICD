@@ -1,220 +1,49 @@
-```html
 <!DOCTYPE html>
 <html>
 <head>
     <title>Thank You Prashanth Sir</title>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Karma">
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Karma">
 
     <style>
-        body,h1,h2,h3,h4,h5,h6 {
-            font-family: "Karma", sans-serif;
+        body{
+            margin:0;
+            font-family:"Karma", serif;
         }
 
-        .hero {
-            background: #f5f5f5;
-            padding: 80px 20px;
-            text-align: center;
+        .hero{
+            background:#efefef;
+            height:320px;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
         }
 
-        .hero h1 {
-            font-size: 48px;
-            margin-bottom: 10px;
+        .hero h1{
+            font-size:64px;
+            font-weight:400;
+            margin:0 0 30px 0;
         }
 
-        .hero p {
-            font-size: 20px;
-        }
-
-        img {
-            border-radius: 8px;
+        .hero p{
+            font-size:22px;
+            margin:0;
         }
     </style>
 </head>
 
 <body>
 
-<!-- Sidebar -->
-<nav class="w3-sidebar w3-bar-block w3-card w3-top w3-xlarge w3-animate-left"
-     style="display:none;z-index:2;width:40%;min-width:300px"
-     id="mySidebar">
-
-    <a href="javascript:void(0)"
-       onclick="w3_close()"
-       class="w3-bar-item w3-button">Close Menu</a>
-
-    <a href="#learning"
-       onclick="w3_close()"
-       class="w3-bar-item w3-button">Learning Highlights</a>
-
-    <a href="#about"
-       onclick="w3_close()"
-       class="w3-bar-item w3-button">About Session</a>
-</nav>
-
-<!-- Top Menu -->
-<div class="w3-top">
-    <div class="w3-white w3-xlarge" style="max-width:1200px;margin:auto">
-        <div class="w3-button w3-padding-16 w3-left" onclick="w3_open()">☰</div>
-        <div class="w3-right w3-padding-16">GitHub Session</div>
-        <div class="w3-center w3-padding-16">Thank You Page</div>
-    </div>
-</div>
-
-<!-- Main Content -->
-<div class="w3-main w3-content" style="max-width:1200px;margin-top:70px">
-
-    <!-- Hero Section -->
     <div class="hero">
         <h1>Thank You, Prashanth Sir!</h1>
-        <p>
-            Thank you for the wonderful GitHub demonstration and
-            insightful learning session.
-        </p>
-    </div>
-
-    <!-- Learning Highlights -->
-    <div class="w3-row-padding w3-padding-32 w3-center" id="learning">
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=500"
-                 style="width:100%">
-            <h3>Git Basics</h3>
-            <p>Understanding version control and repositories.</p>
-        </div>
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500"
-                 style="width:100%">
-            <h3>Commits</h3>
-            <p>Learning how to track project changes effectively.</p>
-        </div>
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=500"
-                 style="width:100%">
-            <h3>Branches</h3>
-            <p>Creating separate workspaces for development.</p>
-        </div>
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500"
-                 style="width:100%">
-            <h3>Pull Requests</h3>
-            <p>Collaborating and reviewing code professionally.</p>
-        </div>
-    </div>
-
-    <!-- Second Row -->
-    <div class="w3-row-padding w3-padding-16 w3-center">
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500"
-                 style="width:100%">
-            <h3>Team Collaboration</h3>
-            <p>Working together using GitHub workflows.</p>
-        </div>
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500"
-                 style="width:100%">
-            <h3>Repository Management</h3>
-            <p>Organizing projects efficiently.</p>
-        </div>
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500"
-                 style="width:100%">
-            <h3>Industry Practices</h3>
-            <p>Real-world software development workflow.</p>
-        </div>
-
-        <div class="w3-quarter">
-            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=500"
-                 style="width:100%">
-            <h3>Hands-On Demo</h3>
-            <p>Practical GitHub demonstration and guidance.</p>
-        </div>
-    </div>
-
-    <hr id="about">
-
-    <!-- About Section -->
-    <div class="w3-container w3-padding-32 w3-center">
-
-        <h3>About the Session</h3>
-
-        <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
-             alt="GitHub"
-             class="w3-image"
-             width="250">
-
-        <div class="w3-padding-32">
-
-            <h4>
-                <b>Learning Through Practice</b>
-            </h4>
-
-            <h6>
-                <i>GitHub Demonstration Session</i>
-            </h6>
-
-            <p>
-                The session helped us understand GitHub fundamentals,
-                version control concepts, branching strategies, pull requests,
-                and collaborative development workflows. The live demonstration
-                made the concepts easy to understand and apply in real projects.
-            </p>
-
-            <h3>Special Thanks</h3>
-
-            <p>
-                Thank you, <b>Prashanth Sir</b>, for sharing your valuable
-                knowledge and experience. Your guidance and practical
-                demonstration made the learning session engaging and memorable.
-            </p>
-        </div>
-    </div>
-
-    <hr>
-
-    <!-- Footer -->
-    <footer class="w3-container w3-center w3-padding-32">
-
-        <h3>Session Tags</h3>
 
         <p>
-            <span class="w3-tag w3-black w3-margin-bottom">GitHub</span>
-            <span class="w3-tag w3-dark-grey w3-margin-bottom">Git</span>
-            <span class="w3-tag w3-dark-grey w3-margin-bottom">Repositories</span>
-            <span class="w3-tag w3-dark-grey w3-margin-bottom">Commits</span>
-            <span class="w3-tag w3-dark-grey w3-margin-bottom">Branches</span>
-            <span class="w3-tag w3-dark-grey w3-margin-bottom">Pull Requests</span>
-            <span class="w3-tag w3-dark-grey w3-margin-bottom">Collaboration</span>
-            <span class="w3-tag w3-dark-grey w3-margin-bottom">Version Control</span>
+            Thank you for the wonderful GitHub demonstration and insightful learning session.
         </p>
-
-        <p>
-            Made with gratitude by the students ❤️
-        </p>
-
-    </footer>
-
-</div>
-
-<script>
-function w3_open() {
-    document.getElementById("mySidebar").style.display = "block";
-}
-
-function w3_close() {
-    document.getElementById("mySidebar").style.display = "none";
-}
-</script>
+    </div>
 
 </body>
 </html>
-```
